@@ -1,0 +1,32 @@
+body{
+    text-align: center;
+    background-color: #252525;
+    font-family: "Poppins", sans-serif;
+    color: #E0E0E0;
+}
+
+table {
+    border-collapse: separate;
+    border-radius: 7px;
+    background-color: #1e1e1e;
+    border-spacing: 15px;
+    width: 80%;
+    margin: 20px auto;
+    box-shadow: inset 0 4px 8px rgba(0,0,0,0.6),
+                inset 0 -4px 8px rgba(255,255,255,0.05);
+}
+
+td, th {
+    border-radius: 5px;
+    padding: 20px 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    }
+
+.vacant, .adv, .reed, .ws, .pt, .sia, .im, .net, .weekend {
+    background-color: #252525;
+}
+
+.days, .time {
+    background-color: #252525;
+}
